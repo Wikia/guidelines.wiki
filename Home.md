@@ -1,5 +1,5 @@
 ##### Table of Contents  
-[PartTrap](#parttrap)  
+[PartTrap](/parttrap)  
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="headers"/>
