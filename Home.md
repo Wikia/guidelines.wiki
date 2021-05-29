@@ -1,6 +1,3 @@
 ##### Table of Contents  
-[PartTrap](/parttrap)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
+[PartTrap](https://github.com/whitelabelco/wurtec/wiki/PartTrap)  
+[Pull Request Guidelines](https://github.com/whitelabelco/wurtec/wiki/Pull-Request-Guidelines)  
